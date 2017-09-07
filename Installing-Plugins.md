@@ -9,5 +9,5 @@ The directory structure should look like this:
 			plugin.so (for Linux)
 			...
 
-In the future, you will be able go to the Virtuoso website, add/buy modules with your personal account, and "sync" them to Rack without worrying about downloads.
+In the future, you will be able go to the VCV website, add/buy modules with your personal account, and "sync" them to Rack without worrying about downloads.
 But for now and forever, the above method will be supported.
