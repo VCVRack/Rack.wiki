@@ -5,6 +5,8 @@
 - [E-Series](https://github.com/VCVRack/ESeries): based on [Synthesis Technology](http://www.synthtech.com/)
 - [Befaco](https://github.com/VCVRack/Befaco): based on [Befaco](https://www.befaco.org/en/)
 
-## Open-source
+## Third-party
 
-## Commercial
+- [Autodafe Module Pack](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-module-pack-for-vcv-rack.html), [Autodafe Drum Kit](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-drum-kit-for-vcv-rack.html), [Autodafe Blank Panel](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-blank-panel-for-vcv-rack.html)
+- [ML-modules](https://github.com/martin-lueders/ML-modules)
+- [av500](https://github.com/av500/vcvrackplugins_av500)
