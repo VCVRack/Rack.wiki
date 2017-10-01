@@ -11,4 +11,4 @@
 - [ML-modules](https://github.com/martin-lueders/ML-modules)
 - [av500](https://github.com/av500/vcvrackplugins_av500)
 - [dekstop](https://github.com/dekstop/vcvrackplugins_dekstop)
-- [VultModules](https://github.com/modlfo/VultModules)
+- [VultModules](https://github.com/modlfo/VultModules): written in [Vult](http://modlfo.github.io/vult/)
