@@ -12,3 +12,4 @@
 - [av500](https://github.com/av500/vcvrackplugins_av500)
 - [dekstop](https://github.com/dekstop/vcvrackplugins_dekstop)
 - [VultModules](https://github.com/modlfo/VultModules): written in [Vult](http://modlfo.github.io/vult/)
+- [luckyxxl](https://github.com/luckyxxl/vcv_luckyxxl)
