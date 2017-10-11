@@ -14,3 +14,4 @@
 - [VultModules](https://github.com/modlfo/VultModules): written in [Vult](http://modlfo.github.io/vult/)
 - [luckyxxl](https://github.com/luckyxxl/vcv_luckyxxl)
 - [MS-Modules](https://github.com/Phal-anx/MS-Modules)
+- [Simple modules pack](https://github.com/IohannRabeson/VCVRack-Simple)
