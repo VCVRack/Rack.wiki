@@ -15,4 +15,4 @@
 - [luckyxxl](https://github.com/luckyxxl/vcv_luckyxxl)
 - [MS-Modules](https://github.com/Phal-anx/MS-Modules)
 - [Simple modules pack](https://github.com/IohannRabeson/VCVRack-Simple)
-- [NYSTHI modules: MVERB and mutations](https://github.com/antoniotuzzi/nysthi/releases/tag/v0.4.0.B) [**README**](https://github.com/antoniotuzzi/nysthi/)<br> direct download: (https://github.com/antoniotuzzi/nysthi/files/1379667/nysthi_v0.4.0.B.zip)
+- [NYSTHI modules: MVERB and mutations](https://github.com/antoniotuzzi/nysthi/releases/tag/v0.4.0.B) [**README**](https://github.com/antoniotuzzi/nysthi/)<br> direct download: (https://github.com/antoniotuzzi/nysthi/files/1380618/nysthi_v0.4.0.C.zip)
