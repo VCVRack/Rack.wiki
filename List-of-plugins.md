@@ -17,3 +17,4 @@
 - [Simple modules pack](https://github.com/IohannRabeson/VCVRack-Simple)
 - [NYSTHI modules: MVERB and mutations](https://github.com/antoniotuzzi/nysthi/): [**Releases**](https://github.com/antoniotuzzi/nysthi/releases)
 - [Sonus Dept](http://sonusmodular.sonusdept.com/): [**Source code**](https://gitlab.com/sonusdept/sonusmodular)
+- [Strum's Mental Modules for VCV Rack] (https://github.com/Strum/Strums_Mental_VCV_Modules)
