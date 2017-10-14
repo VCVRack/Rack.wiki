@@ -17,8 +17,8 @@
 - [luckyxxl](https://github.com/luckyxxl/vcv_luckyxxl)
 - [MS-Modules](https://github.com/Phal-anx/MS-Modules)
 - [Simple modules pack](https://github.com/IohannRabeson/VCVRack-Simple)
-- [NYSTHI modules: MVERB and mutations](https://github.com/antoniotuzzi/nysthi/): [**Releases**](https://github.com/antoniotuzzi/nysthi/releases)
-- [Sonus Dept](http://sonusmodular.sonusdept.com/): [**Source code**](https://gitlab.com/sonusdept/sonusmodular)
+- NYSTHI modules: MVERB and mutations: [**Source**](https://github.com/antoniotuzzi/nysthi/), [**Mac/Windows/Linux**](https://github.com/antoniotuzzi/nysthi/releases)
+- [Sonus Dept](http://sonusmodular.sonusdept.com/): [**Source**](https://gitlab.com/sonusdept/sonusmodular)
 - [Strum's Mental Modules for VCV Rack](https://github.com/Strum/Strums_Mental_VCV_Modules)
 
 *Developers: Edit this page to add your plugins. Follow after Autodafe's example by placing bold links to Source, Mac, Windows, and/or Linux binaries. Please avoid direct links to downloads. If you have a "landing page" for your plugins with download links, use that instead.*
