@@ -7,7 +7,9 @@
 
 ## Third-party
 
-- [Autodafe Module Pack](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-module-pack-for-vcv-rack.html), [Autodafe Drum Kit](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-drum-kit-for-vcv-rack.html), [Autodafe Blank Panel](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-blank-panel-for-vcv-rack.html): [**Source code**](https://github.com/antoniograzioli)
+- Autodafe Module Pack: [**Source**](https://github.com/antoniograzioli/Autodafe), [**Mac/Windows/Linux**](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-module-pack-for-vcv-rack.html)
+- Autodafe Drum Kit: [**Source**](https://github.com/antoniograzioli/Autodafe-Drums), [**Mac/Windows/Linux**](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-drum-kit-for-vcv-rack.html)
+- Autodafe Blank Panel: [**Mac/Windows/Linux**](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-blank-panel-for-vcv-rack.html)
 - [ML-modules](https://github.com/martin-lueders/ML-modules)
 - [av500](https://github.com/av500/vcvrackplugins_av500)
 - [dekstop](https://github.com/dekstop/vcvrackplugins_dekstop)
