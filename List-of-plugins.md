@@ -23,6 +23,6 @@
 | Simple module pack | [**Source**](https://github.com/IohannRabeson/VCVRack-Simple) | [**Mac/Windows**](https://github.com/IohannRabeson/VCVRack-Simple/releases) | v0.4.0
 | Sonus Dept | [**Source**](https://gitlab.com/sonusdept/sonusmodular) | [**Windows/Linux**](http://sonusmodular.sonusdept.com/) | v0.4.0
 | Strum's Mental Modules | [**Source**](https://github.com/Strum/Strums_Mental_VCV_Modules) | | v0.4.0
-| VultModules | [**Source**](https://github.com/modlfo/VultModules) | [**Mac/Windows/Linux**](https://github.com/modlfo/VultModules/releases) | v0.3.2
+| VultModules | [**Source**](https://github.com/modlfo/VultModules) | [**Mac/Windows/Linux**](https://github.com/modlfo/VultModules/releases) | v0.4.0
 
 *Developers: Edit this page to add your plugins. Follow after Autodafe's example by placing bold links to Source, Mac, Windows, and/or Linux binaries. Please avoid direct links to downloads. If you have a "landing page" for your plugins with download links, use that instead.*
