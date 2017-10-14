@@ -7,18 +7,20 @@
 
 ## Third-party
 
-- Autodafe Module Pack: [**Source**](https://github.com/antoniograzioli/Autodafe), [**Mac/Windows/Linux**](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-module-pack-for-vcv-rack.html) for v0.4.0
-- Autodafe Drum Kit: [**Source**](https://github.com/antoniograzioli/Autodafe-Drums), [**Mac/Windows/Linux**](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-drum-kit-for-vcv-rack.html) for v0.4.0
-- Autodafe Blank Panel: [**Mac/Windows/Linux**](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-blank-panel-for-vcv-rack.html) for v0.4.0
-- ML-modules: [**Source**](https://github.com/martin-lueders/ML-modules), [**Mac/Windows**](https://github.com/martin-lueders/ML_modules/releases) for v0.4.0
-- av500: [**Source**](https://github.com/av500/vcvrackplugins_av500) for v0.3.2
-- dekstop: [**Source**](https://github.com/dekstop/vcvrackplugins_dekstop), [**Mac/Windows**](https://github.com/dekstop/vcvrackplugins_dekstop/releases) for v0.3.2
-- VultModules: [**Source**](https://github.com/modlfo/VultModules), [**Mac/Windows/Linux**](https://github.com/modlfo/VultModules/releases) for v0.3.2
-- [luckyxxl](https://github.com/luckyxxl/vcv_luckyxxl)
-- MS-Modules: [**Source**](https://github.com/Phal-anx/MS-Modules), [**Windows**](https://github.com/Phal-anx/MS-Modules/releases) for v0.4.0
-- [Simple modules pack](https://github.com/IohannRabeson/VCVRack-Simple)
-- NYSTHI modules: MVERB and mutations: [**Source**](https://github.com/antoniotuzzi/nysthi/), [**Mac/Windows/Linux**](https://github.com/antoniotuzzi/nysthi/releases)
-- Sonus Dept: [**Source**](https://gitlab.com/sonusdept/sonusmodular), [**Windows/Linux**](http://sonusmodular.sonusdept.com/)
-- [Strum's Mental Modules for VCV Rack](https://github.com/Strum/Strums_Mental_VCV_Modules)
+| Plugin | Source | Binaries | Rack version |
+|--------|--------|----------|--------------|
+| Autodafe Module Pack | [**Source**](https://github.com/antoniograzioli/Autodafe) | [**Mac/Windows/Linux**](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-module-pack-for-vcv-rack.html) | v0.4.0 |
+| Autodafe Drum Kit | [**Source**](https://github.com/antoniograzioli/Autodafe-Drums) | [**Mac/Windows/Linux**](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-drum-kit-for-vcv-rack.html) | v0.4.0
+| Autodafe Blank Panel | | [**Mac/Windows/Linux**](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-blank-panel-for-vcv-rack.html) | v0.4.0
+| ML-modules | [**Source**](https://github.com/martin-lueders/ML-modules) | [**Mac/Windows**](https://github.com/martin-lueders/ML_modules/releases) | v0.4.0
+| av500 | [**Source**](https://github.com/av500/vcvrackplugins_av500) | | v0.3.2
+| dekstop | [**Source**](https://github.com/dekstop/vcvrackplugins_dekstop) | [**Mac/Windows**](https://github.com/dekstop/vcvrackplugins_dekstop/releases) | v0.3.2
+| VultModules | [**Source**](https://github.com/modlfo/VultModules) | [**Mac/Windows/Linux**](https://github.com/modlfo/VultModules/releases) | v0.3.2
+| [luckyxxl](https://github.com/luckyxxl/vcv_luckyxxl)
+| MS-Modules | [**Source**](https://github.com/Phal-anx/MS-Modules) | [**Windows**](https://github.com/Phal-anx/MS-Modules/releases) | v0.4.0
+| [Simple modules pack](https://github.com/IohannRabeson/VCVRack-Simple)
+| NYSTHI modules | MVERB and mutations: [**Source**](https://github.com/antoniotuzzi/nysthi/) | [**Mac/Windows/Linux**](https://github.com/antoniotuzzi/nysthi/releases)
+| Sonus Dept | [**Source**](https://gitlab.com/sonusdept/sonusmodular) | [**Windows/Linux**](http://sonusmodular.sonusdept.com/)
+| [Strum's Mental Modules VCV Rack](https://github.com/Strum/Strums_Mental_VCV_Modules)
 
 *Developers: Edit this page to add your plugins. Follow after Autodafe's example by placing bold links to Source, Mac, Windows, and/or Linux binaries. Please avoid direct links to downloads. If you have a "landing page" for your plugins with download links, use that instead.*
