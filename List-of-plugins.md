@@ -15,7 +15,7 @@
 - [dekstop](https://github.com/dekstop/vcvrackplugins_dekstop)
 - [VultModules](https://github.com/modlfo/VultModules): written in [Vult](http://modlfo.github.io/vult/)
 - [luckyxxl](https://github.com/luckyxxl/vcv_luckyxxl)
-- MS-Modules [**Source**](https://github.com/Phal-anx/MS-Modules), [**Windows**](https://github.com/Phal-anx/MS-Modules/releases)
+- MS-Modules for v0.4.0 [**Source**](https://github.com/Phal-anx/MS-Modules), [**Windows**](https://github.com/Phal-anx/MS-Modules/releases)
 - [Simple modules pack](https://github.com/IohannRabeson/VCVRack-Simple)
 - NYSTHI modules: MVERB and mutations: [**Source**](https://github.com/antoniotuzzi/nysthi/), [**Mac/Windows/Linux**](https://github.com/antoniotuzzi/nysthi/releases)
 - Sonus Dept: [**Source**](https://gitlab.com/sonusdept/sonusmodular), [**Windows/Linux**](http://sonusmodular.sonusdept.com/)
