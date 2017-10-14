@@ -7,15 +7,15 @@
 
 ## Third-party
 
-- Autodafe Module Pack: [**Source**](https://github.com/antoniograzioli/Autodafe), [**Mac/Windows/Linux**](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-module-pack-for-vcv-rack.html)
-- Autodafe Drum Kit: [**Source**](https://github.com/antoniograzioli/Autodafe-Drums), [**Mac/Windows/Linux**](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-drum-kit-for-vcv-rack.html)
-- Autodafe Blank Panel: [**Mac/Windows/Linux**](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-blank-panel-for-vcv-rack.html)
+- Autodafe Module Pack: [**Source**](https://github.com/antoniograzioli/Autodafe), [**Mac/Windows/Linux**](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-module-pack-for-vcv-rack.html) for v0.4.0
+- Autodafe Drum Kit: [**Source**](https://github.com/antoniograzioli/Autodafe-Drums), [**Mac/Windows/Linux**](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-drum-kit-for-vcv-rack.html) for v0.4.0
+- Autodafe Blank Panel: [**Mac/Windows/Linux**](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-blank-panel-for-vcv-rack.html) for v0.4.0
 - [ML-modules](https://github.com/martin-lueders/ML-modules)
 - [av500](https://github.com/av500/vcvrackplugins_av500)
 - [dekstop](https://github.com/dekstop/vcvrackplugins_dekstop)
 - [VultModules](https://github.com/modlfo/VultModules): written in [Vult](http://modlfo.github.io/vult/)
 - [luckyxxl](https://github.com/luckyxxl/vcv_luckyxxl)
-- MS-Modules for v0.4.0 [**Source**](https://github.com/Phal-anx/MS-Modules), [**Windows**](https://github.com/Phal-anx/MS-Modules/releases)
+- MS-Modules: [**Source**](https://github.com/Phal-anx/MS-Modules), [**Windows**](https://github.com/Phal-anx/MS-Modules/releases) for v0.4.0
 - [Simple modules pack](https://github.com/IohannRabeson/VCVRack-Simple)
 - NYSTHI modules: MVERB and mutations: [**Source**](https://github.com/antoniotuzzi/nysthi/), [**Mac/Windows/Linux**](https://github.com/antoniotuzzi/nysthi/releases)
 - Sonus Dept: [**Source**](https://gitlab.com/sonusdept/sonusmodular), [**Windows/Linux**](http://sonusmodular.sonusdept.com/)
