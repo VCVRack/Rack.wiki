@@ -1,9 +1,11 @@
 ## Official
 
-- [Fundamental](https://github.com/VCVRack/Fundamental): in collaboration with [Grayscale](http://grayscale.info/), included with Rack download on [VCVRack.com](https://vcvrack.com/)
-- [Audible Instruments](https://github.com/VCVRack/AudibleInstruments): based on [Mutable Instruments](https://mutable-instruments.net/)
-- [E-Series](https://github.com/VCVRack/ESeries): based on [Synthesis Technology](http://www.synthtech.com/)
-- [Befaco](https://github.com/VCVRack/Befaco): based on [Befaco](https://www.befaco.org/en/)
+| Plugin | Based on |
+|--------|----------|
+[Fundamental](https://github.com/VCVRack/Fundamental) | designed by [Grayscale](http://grayscale.info/)
+[Audible Instruments](https://github.com/VCVRack/AudibleInstruments) | [Mutable Instruments](https://mutable-instruments.net/)
+[E-Series](https://github.com/VCVRack/ESeries) | [Synthesis Technology](http://www.synthtech.com/)
+[Befaco](https://github.com/VCVRack/Befaco) | [Befaco](https://www.befaco.org/en/)
 
 ## Third-party
 
