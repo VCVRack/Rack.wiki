@@ -16,11 +16,11 @@
 | av500 | [**Source**](https://github.com/av500/vcvrackplugins_av500) | | v0.3.2
 | dekstop | [**Source**](https://github.com/dekstop/vcvrackplugins_dekstop) | [**Mac/Windows**](https://github.com/dekstop/vcvrackplugins_dekstop/releases) | v0.3.2
 | VultModules | [**Source**](https://github.com/modlfo/VultModules) | [**Mac/Windows/Linux**](https://github.com/modlfo/VultModules/releases) | v0.3.2
-| [luckyxxl](https://github.com/luckyxxl/vcv_luckyxxl)
+| luckyxxl | [**Source**](https://github.com/luckyxxl/vcv_luckyxxl) | | v0.3.2
 | MS-Modules | [**Source**](https://github.com/Phal-anx/MS-Modules) | [**Windows**](https://github.com/Phal-anx/MS-Modules/releases) | v0.4.0
-| [Simple modules pack](https://github.com/IohannRabeson/VCVRack-Simple)
-| NYSTHI modules | MVERB and mutations: [**Source**](https://github.com/antoniotuzzi/nysthi/) | [**Mac/Windows/Linux**](https://github.com/antoniotuzzi/nysthi/releases)
-| Sonus Dept | [**Source**](https://gitlab.com/sonusdept/sonusmodular) | [**Windows/Linux**](http://sonusmodular.sonusdept.com/)
-| [Strum's Mental Modules VCV Rack](https://github.com/Strum/Strums_Mental_VCV_Modules)
+| Simple modules pack | [**Source**](https://github.com/IohannRabeson/VCVRack-Simple) | | v0.4.0
+| NYSTHI | [**Source**](https://github.com/antoniotuzzi/nysthi/) | [**Mac/Windows/Linux**](https://github.com/antoniotuzzi/nysthi/releases) | v0.4.0
+| Sonus Dept | [**Source**](https://gitlab.com/sonusdept/sonusmodular) | [**Windows/Linux**](http://sonusmodular.sonusdept.com/) | v0.4.0
+| Strum's Mental Modules | [**Source**](https://github.com/Strum/Strums_Mental_VCV_Modules) | | v0.4.0
 
 *Developers: Edit this page to add your plugins. Follow after Autodafe's example by placing bold links to Source, Mac, Windows, and/or Linux binaries. Please avoid direct links to downloads. If you have a "landing page" for your plugins with download links, use that instead.*
