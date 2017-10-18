@@ -18,7 +18,7 @@ Befaco | [**Source**](https://github.com/VCVRack/Befaco) | [Befaco](https://www.
 | dekstop | [**Source**](https://github.com/dekstop/vcvrackplugins_dekstop) | [**Mac/Windows**](https://github.com/dekstop/vcvrackplugins_dekstop/releases) | v0.3.2
 | JW-Modules | [**Source**](https://github.com/jeremywen/JW-Modules) | [**Mac/Windows**](https://github.com/jeremywen/JW-Modules/releases) | v0.4.0
 | luckyxxl | [**Source**](https://github.com/luckyxxl/vcv_luckyxxl) | | v0.4.0
-| ML-modules | [**Source**](https://github.com/martin-lueders/ML_modules) | [**Mac/Windows**](https://github.com/martin-lueders/ML_modules/releases) | v0.4.0
+| ML-modules | [**Source**](https://github.com/martin-lueders/ML-modules) | [**Mac/Windows**](https://github.com/martin-lueders/ML_modules/releases) | v0.4.0
 | MS-Modules | [**Source**](https://github.com/Phal-anx/MS-Modules) | [**Mac/Windows**](https://github.com/Phal-anx/MS-Modules/releases) | v0.4.0
 | NYSTHI | [**Source**](https://github.com/antoniotuzzi/nysthi/) | [**Mac/Windows/Linux**](https://github.com/antoniotuzzi/nysthi/releases) | v0.4.0
 | Simple module pack | [**Source**](https://github.com/IohannRabeson/VCVRack-Simple) | [**Mac/Windows**](https://github.com/IohannRabeson/VCVRack-Simple/releases) | v0.4.0
