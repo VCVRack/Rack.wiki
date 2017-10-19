@@ -20,7 +20,7 @@ Befaco | [**Source**](https://github.com/VCVRack/Befaco) | [Befaco](https://www.
 | luckyxxl | [**Source**](https://github.com/luckyxxl/vcv_luckyxxl) | | v0.4.0
 | ML-modules | [**Source**](https://github.com/martin-lueders/ML-modules) | [**Mac/Windows**](https://github.com/martin-lueders/ML_modules/releases) | v0.4.0
 | MS-Modules | [**Source**](https://github.com/Phal-anx/MS-Modules) | [**Mac/Windows**](https://github.com/Phal-anx/MS-Modules/releases) | v0.4.0
-| NYSTHI | [**Source**](https://github.com/antoniotuzzi/nysthi/) | [**Mac/Windows/Linux**](https://github.com/antoniotuzzi/nysthi/releases) | v0.4.0
+| NYSTHI | | [**Mac/Windows/Linux**](https://github.com/antoniotuzzi/nysthi/releases) | v0.4.0
 | Simple module pack | [**Source**](https://github.com/IohannRabeson/VCVRack-Simple) | [**Mac/Windows**](https://github.com/IohannRabeson/VCVRack-Simple/releases) | v0.4.0
 | Sonus Dept | [**Source**](https://gitlab.com/sonusdept/sonusmodular) | [**Mac/Windows/Linux**](http://sonusmodular.sonusdept.com/) | v0.4.0
 | Strum's Mental Modules | [**Source**](https://github.com/Strum/Strums_Mental_VCV_Modules) | [**Windows**](https://github.com/Strum/Strums_Mental_VCV_Modules/blob/master/Releases/Windows) | v0.4.0
