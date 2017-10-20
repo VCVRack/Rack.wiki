@@ -29,7 +29,3 @@ Befaco | [**Source**](https://github.com/VCVRack/Befaco) | [Befaco](https://www.
 *Developers: Edit this page to add your plugins. Follow after Autodafe's example by placing bold links to Source, Mac, Windows, and/or Linux binaries. Please avoid direct links to downloads. If you have a "landing page" for your plugins with download links, use that instead.*
 
 *Developers: please follow the versioning instructions here* https://github.com/VCVRack/Rack/issues/266
-
-#### Tools
-
-[update-vcv-rack-plugins.sh](https://gist.github.com/jeremywen/770a1bf5c36db84af1cd24e64da78978): Clones and builds each repo on this page. Use at your own risk.
