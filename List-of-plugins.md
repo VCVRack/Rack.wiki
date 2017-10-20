@@ -14,7 +14,7 @@ Befaco | [**Source**](https://github.com/VCVRack/Befaco) | [Befaco](https://www.
 | Autodafe Blank Panel | | [**Mac/Windows/Linux**](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-blank-panel-for-vcv-rack.html) | v0.4.0
 | Autodafe Drum Kit | [**Source**](https://github.com/antoniograzioli/Autodafe-Drums) | [**Mac/Windows/Linux**](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-drum-kit-for-vcv-rack.html) | v0.4.0
 | Autodafe Module Pack | [**Source**](https://github.com/antoniograzioli/Autodafe) | [**Mac/Windows/Linux**](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-module-pack-for-vcv-rack.html) | v0.4.0 |
-| av500 | [**Source**](https://github.com/av500/vcvrackplugins_av500) | | v0.3.2
+| av500 | [**Source**](https://github.com/av500/vcvrackplugins_av500) | | v0.4.0
 | dekstop | [**Source**](https://github.com/dekstop/vcvrackplugins_dekstop) | [**Mac/Windows**](https://github.com/dekstop/vcvrackplugins_dekstop/releases) | v0.3.2
 | JW-Modules | [**Source**](https://github.com/jeremywen/JW-Modules) | [**Mac/Windows**](https://github.com/jeremywen/JW-Modules/releases) | v0.4.0
 | luckyxxl | [**Source**](https://github.com/luckyxxl/vcv_luckyxxl) | | v0.4.0
