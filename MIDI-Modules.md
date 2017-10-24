@@ -75,7 +75,7 @@ There are two options:
 + **Learn:** Right click **and hold** a text field. Turn a knob on your controller to learn the number for the selected output
 
 ## Output Sync
-If you load a patch or configure a controller number, your controller might be **out of sync**. In this case, if you turn your knob, Rack will detect that the controller is out of sync which is indicated by a red light in the corner of the output. The light will **dim** according to how close you are to the correct output value. If the controller is back in sync with the output you can change the value again.
+If you load a patch or configure a controller number, your controller might be **out of sync** with the output value. In this case, if you turn your knob, Rack will detect that the controller is out of sync which is then indicated by a red light in the corner of the output. The light will **dim** according to how close you are to the correct output value. If the controller is back in sync with the output you can change the value again.
 
 **Note:** Turn your knob slowly when trying to get back in sync.  
 
