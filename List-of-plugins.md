@@ -26,6 +26,7 @@ Befaco | [**Source**](https://github.com/VCVRack/Befaco) | [Befaco](https://www.
 | Sonus Dept | [**Source**](https://gitlab.com/sonusdept/sonusmodular) | [**Mac/Windows/Linux**](http://sonusmodular.sonusdept.com/) | v0.4.0
 | Strum's Mental Modules | [**Source**](https://github.com/Strum/Strums_Mental_VCV_Modules) | [**Mac/Windows/Linux**](https://github.com/Strum/Strums_Mental_VCV_Modules/blob/master/Releases) | v0.4.0
 | VultModules | [**Source**](https://github.com/modlfo/VultModules) | [**Mac/Windows/Linux**](https://github.com/modlfo/VultModules/releases) | v0.4.0
+| Arable Instruments  |  [**Source**](https://github.com/adbrant/ArableInstruments) | [**Mac/Windows**](https://github.com/adbrant/ArableInstruments/releases) | v0.4.0
 
 
 *Developers: Edit this page to add your plugins. Follow after Autodafe's example by placing bold links to Source, Mac, Windows, and/or Linux binaries. Please avoid direct links to downloads. If you have a "landing page" for your plugins with download links, use that instead.*
