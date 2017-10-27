@@ -1,6 +1,6 @@
 ## Official
 
-| Plugin | Source / Download | Based on |
+| Plugin | Source | Based on |
 |--------|-------------------|----------|
 Fundamental | [**Source**](https://github.com/VCVRack/Fundamental) | designed by [Grayscale](http://grayscale.info/)
 Audible Instruments | [**Source**](https://github.com/VCVRack/AudibleInstruments) | [Mutable Instruments](https://mutable-instruments.net/)
