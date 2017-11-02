@@ -2,10 +2,10 @@
 
 | Plugin | Source | Manual | Based on |
 |--------|--------|--------|----------|
-| Fundamental | [**Source**](https://github.com/VCVRack/Fundamental) | | designed by [Grayscale](http://grayscale.info/) |
-| Audible Instruments | [**Source**](https://github.com/VCVRack/AudibleInstruments) | | [Mutable Instruments](https://mutable-instruments.net/) |
-| E-Series | [**Source**](https://github.com/VCVRack/ESeries) | | [Synthesis Technology](http://www.synthtech.com/) |
-| Befaco | [**Source**](https://github.com/VCVRack/Befaco) | | [Befaco](https://www.befaco.org/en/) |
+| Fundamental | [Source](https://github.com/VCVRack/Fundamental) | | designed by [Grayscale](http://grayscale.info/) |
+| Audible Instruments | [Source](https://github.com/VCVRack/AudibleInstruments) | | [Mutable Instruments](https://mutable-instruments.net/) |
+| E-Series | [Source](https://github.com/VCVRack/ESeries) | | [Synthesis Technology](http://www.synthtech.com/) |
+| Befaco | [Source](https://github.com/VCVRack/Befaco) | | [Befaco](https://www.befaco.org/en/) |
 
 ## Third-party
 
@@ -13,24 +13,24 @@
 
 | Plugin | Download | Manual | Source | Rack version |
 |--------|----------|--------|--------|--------------|
-| Autodafe Blank Panel | [**Mac/Windows/Linux**](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-blank-panel-for-vcv-rack.html) | | | v0.4.0
-| Autodafe Drum Kit | [**Mac/Windows/Linux**](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-drum-kit-for-vcv-rack.html) | | [**Source**](https://github.com/antoniograzioli/Autodafe-Drums) | v0.4.0
-| Autodafe Module Pack | [**Mac/Windows/Linux**](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-module-pack-for-vcv-rack.html) | | [**Source**](https://github.com/antoniograzioli/Autodafe) | v0.4.0 |
-| av500 | | | [**Source**](https://github.com/av500/vcvrackplugins_av500) | v0.4.0
-| dekstop | [**Mac/Windows**](https://github.com/dekstop/vcvrackplugins_dekstop/releases) | | [**Source**](https://github.com/dekstop/vcvrackplugins_dekstop) | v0.3.2
-| KarateSnoopy | [**Mac/Windows**](https://github.com/KarateSnoopy/vcv-karatesnoopy/releases) | | [**Source**](https://github.com/KarateSnoopy/vcv-karatesnoopy) | v0.4.0
-| JW-Modules | [**Mac/Windows**](https://github.com/jeremywen/JW-Modules/releases) | | [**Source**](https://github.com/jeremywen/JW-Modules) | v0.4.0
-| luckyxxl | | | [**Source**](https://github.com/luckyxxl/vcv_luckyxxl) | v0.4.0
-| ML-modules | [**Mac/Windows**](https://github.com/martin-lueders/ML_modules/releases) | | [**Source**](https://github.com/martin-lueders/ML-modules) | v0.4.0
-| MS-Modules | [**Mac/Windows**](https://github.com/Phal-anx/MS-Modules/releases) | | [**Source**](https://github.com/Phal-anx/MS-Modules) | v0.4.0
-| NYSTHI | [**Mac/Windows/Linux**](https://github.com/antoniotuzzi/nysthi/releases) | | | v0.4.0
-| Simple module pack | [**Mac/Windows**](https://github.com/IohannRabeson/VCVRack-Simple/releases) | | [**Source**](https://github.com/IohannRabeson/VCVRack-Simple) | v0.4.0
-| Sonus Dept | [**Mac/Windows/Linux**](http://sonusmodular.sonusdept.com/) | | [**Source**](https://gitlab.com/sonusdept/sonusmodular) | v0.4.0
-| Strum's Mental Modules | [**Mac/Windows/Linux**](https://github.com/Strum/Strums_Mental_VCV_Modules/blob/master/Releases) | | [**Source**](https://github.com/Strum/Strums_Mental_VCV_Modules) | v0.4.0
-| VultModules | [**Mac/Windows/Linux**](https://modlfo.github.io/VultModules/) | [Manual](https://modlfo.github.io/VultModules/) | [**Source**](https://github.com/modlfo/VultModules) | v0.4.0
-| Arable Instruments  | [**Mac/Windows**](https://github.com/adbrant/ArableInstruments/releases) | |  [**Source**](https://github.com/adbrant/ArableInstruments) | v0.4.0
-| LOGinstruments  | [**Mac/Windows/Linux**](https://github.com/leopard86/LOGinstruments/releases) | |  [**Source**](https://github.com/leopard86/LOGinstruments) | v0.4.0
-| mscHack | [**Windows**](https://github.com/mschack/VCV-Rack-Plugins) | | [**Source**](https://github.com/mschack/VCV-Rack-Plugins) | v0.4.0
+| Autodafe Blank Panel | [Mac/Windows/Linux](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-blank-panel-for-vcv-rack.html) | | | v0.4.0
+| Autodafe Drum Kit | [Mac/Windows/Linux](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-drum-kit-for-vcv-rack.html) | | [Source](https://github.com/antoniograzioli/Autodafe-Drums) | v0.4.0
+| Autodafe Module Pack | [Mac/Windows/Linux](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-module-pack-for-vcv-rack.html) | | [Source](https://github.com/antoniograzioli/Autodafe) | v0.4.0 |
+| av500 | | | [Source](https://github.com/av500/vcvrackplugins_av500) | v0.4.0
+| dekstop | [Mac/Windows](https://github.com/dekstop/vcvrackplugins_dekstop/releases) | | [Source](https://github.com/dekstop/vcvrackplugins_dekstop) | v0.3.2
+| KarateSnoopy | [Mac/Windows](https://github.com/KarateSnoopy/vcv-karatesnoopy/releases) | | [Source](https://github.com/KarateSnoopy/vcv-karatesnoopy) | v0.4.0
+| JW-Modules | [Mac/Windows](https://github.com/jeremywen/JW-Modules/releases) | | [Source](https://github.com/jeremywen/JW-Modules) | v0.4.0
+| luckyxxl | | | [Source](https://github.com/luckyxxl/vcv_luckyxxl) | v0.4.0
+| ML-modules | [Mac/Windows](https://github.com/martin-lueders/ML_modules/releases) | | [Source](https://github.com/martin-lueders/ML-modules) | v0.4.0
+| MS-Modules | [Mac/Windows](https://github.com/Phal-anx/MS-Modules/releases) | | [Source](https://github.com/Phal-anx/MS-Modules) | v0.4.0
+| NYSTHI | [Mac/Windows/Linux](https://github.com/antoniotuzzi/nysthi/releases) | | | v0.4.0
+| Simple module pack | [Mac/Windows](https://github.com/IohannRabeson/VCVRack-Simple/releases) | | [Source](https://github.com/IohannRabeson/VCVRack-Simple) | v0.4.0
+| Sonus Dept | [Mac/Windows/Linux](http://sonusmodular.sonusdept.com/) | | [Source](https://gitlab.com/sonusdept/sonusmodular) | v0.4.0
+| Strum's Mental Modules | [Mac/Windows/Linux](https://github.com/Strum/Strums_Mental_VCV_Modules/blob/master/Releases) | | [Source](https://github.com/Strum/Strums_Mental_VCV_Modules) | v0.4.0
+| VultModules | [Mac/Windows/Linux](https://modlfo.github.io/VultModules/) | [Manual](https://modlfo.github.io/VultModules/) | [Source](https://github.com/modlfo/VultModules) | v0.4.0
+| Arable Instruments  | [Mac/Windows](https://github.com/adbrant/ArableInstruments/releases) | |  [Source](https://github.com/adbrant/ArableInstruments) | v0.4.0
+| LOGinstruments  | [Mac/Windows/Linux](https://github.com/leopard86/LOGinstruments/releases) | |  [Source](https://github.com/leopard86/LOGinstruments) | v0.4.0
+| mscHack | [Windows](https://github.com/mschack/VCV-Rack-Plugins) | | [Source](https://github.com/mschack/VCV-Rack-Plugins) | v0.4.0
 
 *Developers: Edit this page to add your plugins. Follow after Autodafe's example by placing bold links to Source, Mac, Windows, and/or Linux binaries. Please avoid direct links to downloads. If you have a "landing page" for your plugins with download links, use that instead.*
 
