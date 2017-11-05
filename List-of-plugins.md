@@ -11,7 +11,7 @@
 
 *Install third-party plugins at your own risk. Like VST plugins, installing plugins from unknown sources may compromise your computer and personal information.*
 
-| Plugin | Download | Manual | Source | Rack version |
+| Plugin | Download | Manual | Source | Version* |
 |--------|----------|--------|--------|--------------|
 | Autodafe Blank Panel | [Mac/Windows/Linux](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-blank-panel-for-vcv-rack.html) | | | v0.4.0
 | Autodafe Drum Kit | [Mac/Windows/Linux](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-drum-kit-for-vcv-rack.html) | | [Source](https://github.com/antoniograzioli/Autodafe-Drums) | v0.4.0
@@ -34,4 +34,4 @@
 
 *Developers: Edit this page to add your plugins. Follow after Autodafe's example by placing bold links to Source, Mac, Windows, and/or Linux binaries. Please avoid direct links to downloads. If you have a "landing page" for your plugins with download links, use that instead.*
 
-*Developers: please follow the versioning instructions here* https://github.com/VCVRack/Rack/issues/266
+*\*Developers: please follow the versioning instructions here* https://github.com/VCVRack/Rack/issues/266
