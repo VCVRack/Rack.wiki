@@ -34,4 +34,4 @@
 
 *Developers: Edit this page to add your plugins. Follow after Autodafe's example by placing bold links to Source, Mac, Windows, and/or Linux binaries. Please avoid direct links to downloads. If you have a "landing page" for your plugins with download links, use that instead.*
 
-*\*Developers: please follow the versioning instructions here* https://github.com/VCVRack/Rack/issues/266
+*\*All v0.4.x plugins work with Rack v0.4. Developers: please follow the versioning instructions here* https://github.com/VCVRack/Rack/issues/266
