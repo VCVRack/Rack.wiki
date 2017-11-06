@@ -20,7 +20,7 @@
 | dekstop | [Mac/Windows](https://github.com/dekstop/vcvrackplugins_dekstop/releases) | | [Source](https://github.com/dekstop/vcvrackplugins_dekstop) | v0.3.2
 | HetrickCV | | | [Source](https://github.com/mhetrick/hetrickcv) | Dev
 | KarateSnoopy | [Mac/Windows](https://github.com/KarateSnoopy/vcv-karatesnoopy/releases) | | [Source](https://github.com/KarateSnoopy/vcv-karatesnoopy) | v0.4.0
-| JW-Modules | [Mac/Windows](https://github.com/jeremywen/JW-Modules/releases) | | [Source](https://github.com/jeremywen/JW-Modules) | v0.4.0
+| JW-Modules | [Mac/Windows/Linux](https://github.com/jeremywen/JW-Modules/releases) | | [Source](https://github.com/jeremywen/JW-Modules) | v0.4.0
 | luckyxxl | | | [Source](https://github.com/luckyxxl/vcv_luckyxxl) | v0.4.0
 | ML-modules | [Mac/Windows](https://github.com/martin-lueders/ML_modules/releases) | | [Source](https://github.com/martin-lueders/ML-modules) | v0.4.0
 | MS-Modules | [Mac/Windows](https://github.com/Phal-anx/MS-Modules/releases) | | [Source](https://github.com/Phal-anx/MS-Modules) | v0.4.0
