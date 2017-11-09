@@ -1,6 +1,8 @@
 Plugins are distributed as .zip files.
 To use them in *Rack*, unzip and move the extracted folder to the `plugins` directory in the Rack folder.
+
 Mac OSX: the directory for additional plugins is located in Documents.
+
 The directory structure should look like this:
 
 	plugins/
