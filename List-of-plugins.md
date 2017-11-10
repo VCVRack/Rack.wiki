@@ -20,7 +20,7 @@
 | dekstop | [Mac/Windows](https://github.com/dekstop/vcvrackplugins_dekstop/releases) | | [Source](https://github.com/dekstop/vcvrackplugins_dekstop) | v0.3.2
 | Gratrix | | | [Source](https://github.com/gratrix/vcv-gratrix) |
 | HetrickCV | | | [Source](https://github.com/mhetrick/hetrickcv) |
-| JE | | | [Source](https://github.com/eres-j/VCVRack-plugin-JE) | dev
+| JE | | | [Source](https://github.com/eres-j/VCVRack-plugin-JE) |
 | KarateSnoopy | [Mac/Windows](https://github.com/KarateSnoopy/vcv-karatesnoopy/releases) | | [Source](https://github.com/KarateSnoopy/vcv-karatesnoopy) | v0.4.0
 | JW-Modules | [Mac/Windows/Linux](https://github.com/jeremywen/JW-Modules/releases) | | [Source](https://github.com/jeremywen/JW-Modules) | v0.4.0
 | luckyxxl | | | [Source](https://github.com/luckyxxl/vcv_luckyxxl) | v0.4.0
@@ -38,4 +38,4 @@
 
 *Developers: Edit this page to add your plugins. Follow after Autodafe's example by placing bold links to Source, Mac, Windows, and/or Linux binaries. Please avoid direct links to downloads. If you have a "landing page" for your plugins with download links, use that instead.*
 
-*\*All v0.4.x plugins work with Rack v0.4. Developers: please follow the versioning instructions here* https://github.com/VCVRack/Rack/issues/266
+*\*All v0.4.x plugins work with Rack v0.4. Developers: please follow the versioning instructions here* https://github.com/VCVRack/Rack/issues/266 Please don't write "dev"---that just means you haven't made a release yet. 
