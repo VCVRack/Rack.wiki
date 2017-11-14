@@ -26,7 +26,7 @@
 | luckyxxl | | | [Source](https://github.com/luckyxxl/vcv_luckyxxl) | v0.4.0
 | ML-modules | [Mac/Windows](https://github.com/martin-lueders/ML_modules/releases) | | [Source](https://github.com/martin-lueders/ML-modules) | v0.4.0
 | MS-Modules | [Mac/Windows](https://github.com/Phal-anx/MS-Modules/releases) | | [Source](https://github.com/Phal-anx/MS-Modules) | v0.4.0
-| NYSTHI | [Mac/Windows/Linux](https://github.com/antoniotuzzi/nysthi/releases) | | | v0.4.10
+| NYSTHI | [Mac/Windows/Linux](https://github.com/antoniotuzzi/nysthi/releases) | | | v0.4.11
 | Simple module pack | [Mac/Windows](https://github.com/IohannRabeson/VCVRack-Simple/releases) | | [Source](https://github.com/IohannRabeson/VCVRack-Simple) | v0.4.0
 | Sonus Dept | [Mac/Windows/Linux](http://sonusmodular.sonusdept.com/) | | [Source](https://gitlab.com/sonusdept/sonusmodular) | v0.4.0
 | Strum's Mental Modules | [Mac/Windows/Linux](https://github.com/Strum/Strums_Mental_VCV_Modules/blob/master/Releases) | | [Source](https://github.com/Strum/Strums_Mental_VCV_Modules) | v0.4.0
