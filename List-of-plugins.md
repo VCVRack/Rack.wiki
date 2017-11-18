@@ -19,7 +19,7 @@
 | av500 | | | [Source](https://github.com/av500/vcvrackplugins_av500) | v0.4.0
 | dekstop | [Mac/Windows](https://github.com/dekstop/vcvrackplugins_dekstop/releases) | | [Source](https://github.com/dekstop/vcvrackplugins_dekstop) | v0.3.2
 | Gratrix | | | [Source](https://github.com/gratrix/vcv-gratrix) |
-| HetrickCV | | | [Source](https://github.com/mhetrick/hetrickcv) |
+| HetrickCV | [Mac/Windows](https://github.com/mhetrick/hetrickcv/releases) | [Manual](https://github.com/mhetrick/hetrickcv/blob/master/README.md) | [Source](https://github.com/mhetrick/hetrickcv) | v0.5.0
 | JE | [Windows/Mac](https://github.com/eres-j/VCVRack-plugin-JE/releases) | | [Source](https://github.com/eres-j/VCVRack-plugin-JE) | v0.4.0
 | KarateSnoopy | [Mac/Windows](https://github.com/KarateSnoopy/vcv-karatesnoopy/releases) | | [Source](https://github.com/KarateSnoopy/vcv-karatesnoopy) | v0.4.0
 | JW-Modules | [Mac/Windows/Linux](https://github.com/jeremywen/JW-Modules/releases) | | [Source](https://github.com/jeremywen/JW-Modules) | v0.4.0
