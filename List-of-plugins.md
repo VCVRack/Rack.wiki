@@ -28,7 +28,7 @@
 | MS-Modules | [Mac/Windows](https://github.com/Phal-anx/MS-Modules/releases) | | [Source](https://github.com/Phal-anx/MS-Modules) | v0.4.0
 | NYSTHI | [Mac/Windows/Linux](https://github.com/nysthi/nysthi/releases/) | | | v0.4.12
 | Simple module pack | [Mac/Windows](https://github.com/IohannRabeson/VCVRack-Simple/releases) | | [Source](https://github.com/IohannRabeson/VCVRack-Simple) | v0.4.0
-| Sonus Dept | [Mac/Windows/Linux](http://sonusmodular.sonusdept.com/) | | [Source](https://gitlab.com/sonusdept/sonusmodular) | v0.4.0
+| Sonus Dept | [Mac/Windows/Linux](http://sonusmodular.sonusdept.com/) | | [Source](https://gitlab.com/sonusdept/sonusmodular) | v0.5.0
 | Strum's Mental Modules | [Mac/Windows/Linux](https://github.com/Strum/Strums_Mental_VCV_Modules/blob/master/Releases) | [Manual](https://github.com/Strum/Strums_Mental_VCV_Modules/wiki/Mental-Modules-WIKI/) | [Source](https://github.com/Strum/Strums_Mental_VCV_Modules) | v0.4.0
 | VultModules | [Mac/Windows/Linux](https://modlfo.github.io/VultModules/download/) | [Manual](https://modlfo.github.io/VultModules/) | [Source](https://github.com/modlfo/VultModules) | v0.4.3
 | Arable Instruments  | [Mac/Windows](https://github.com/adbrant/ArableInstruments/releases) | |  [Source](https://github.com/adbrant/ArableInstruments) | v0.4.0
