@@ -33,7 +33,7 @@
 | VultModules | [Mac/Windows/Linux](https://modlfo.github.io/VultModules/download/) | [Manual](https://modlfo.github.io/VultModules/) | [Source](https://github.com/modlfo/VultModules) | v0.4.3
 | Arable Instruments  | [Mac/Windows](https://github.com/adbrant/ArableInstruments/releases) | |  [Source](https://github.com/adbrant/ArableInstruments) | v0.4.0
 | LOGinstruments  | [Mac/Windows/Linux](https://github.com/leopard86/LOGinstruments/releases) | |  [Source](https://github.com/leopard86/LOGinstruments) | v0.4.0
-| mscHack | [Windows](https://github.com/mschack/VCV-Rack-Plugins) | | [Source](https://github.com/mschack/VCV-Rack-Plugins) | v0.4.0
+| mscHack | [Windows](https://github.com/mschack/VCV-Rack-Plugins/blob/master/mscHack.zip) | | [Source](https://github.com/mschack/VCV-Rack-Plugins) | v0.4.0
 | bid°° | [Windows](https://github.com/sebastien-bouffier/Bidoo/releases) | | [Source](https://github.com/sebastien-bouffier/Bidoo) | v0.4.0
 | PvC | | | [Source](https://github.com/phdsg/PvC) |
 
