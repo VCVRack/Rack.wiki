@@ -36,6 +36,7 @@
 | mscHack | [Windows](https://github.com/mschack/VCV-Rack-Plugins/blob/master/mscHack.zip) | | [Source](https://github.com/mschack/VCV-Rack-Plugins) | v0.4.0
 | bid°° | [Windows](https://github.com/sebastien-bouffier/Bidoo/releases) | | [Source](https://github.com/sebastien-bouffier/Bidoo) | v0.4.0
 | PvC | | | [Source](https://github.com/phdsg/PvC) |
+| Bogaudio | | | [Source](https://github.com/bogaudio/BogaudioModules) |
 
 *Developers: Edit this page to add your plugins. Follow after Autodafe's example by placing bold links to Source, Mac, Windows, and/or Linux binaries. Please avoid direct links to downloads. If you have a "landing page" for your plugins with download links, use that instead.*
 
