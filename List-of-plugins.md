@@ -20,7 +20,7 @@
 | dekstop | [Mac/Windows](https://github.com/dekstop/vcvrackplugins_dekstop/releases) | | [Source](https://github.com/dekstop/vcvrackplugins_dekstop) | v0.4.0
 | Gratrix | | [Manual](http://gratrix.net/vcvrack/) | [Source](https://github.com/gratrix/vcv-gratrix) |
 | HetrickCV | [Mac/Windows](https://github.com/mhetrick/hetrickcv/releases) | [Manual](https://github.com/mhetrick/hetrickcv/blob/master/README.md) | [Source](https://github.com/mhetrick/hetrickcv) | v0.5.0
-| JE | [Windows/Mac](https://github.com/eres-j/VCVRack-plugin-JE/releases) | | [Source](https://github.com/eres-j/VCVRack-plugin-JE) | v0.4.0
+| JE | [Windows](https://github.com/eres-j/VCVRack-plugin-JE/releases) | | [Source](https://github.com/eres-j/VCVRack-plugin-JE) | v0.5.0
 | KarateSnoopy | [Mac/Windows](https://github.com/KarateSnoopy/vcv-karatesnoopy/releases) | | [Source](https://github.com/KarateSnoopy/vcv-karatesnoopy) | v0.4.0
 | JW-Modules | [Mac/Windows/Linux](https://github.com/jeremywen/JW-Modules/releases) | | [Source](https://github.com/jeremywen/JW-Modules) | v0.4.0
 | luckyxxl | | | [Source](https://github.com/luckyxxl/vcv_luckyxxl) | v0.4.0
