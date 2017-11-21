@@ -27,8 +27,8 @@
 | JE | [Windows](https://github.com/eres-j/VCVRack-plugin-JE/releases) | | [Source](https://github.com/eres-j/VCVRack-plugin-JE) | v0.5.0
 | JW-Modules | [Mac/Windows/Linux](https://github.com/jeremywen/JW-Modules/releases) | | [Source](https://github.com/jeremywen/JW-Modules) | v0.4.0
 | KarateSnoopy | [Mac/Windows](https://github.com/KarateSnoopy/vcv-karatesnoopy/releases) | | [Source](https://github.com/KarateSnoopy/vcv-karatesnoopy) | v0.4.0
-| Lindenberg Research | [Mac/Windows](https://github.com/lindenbergresearch/LRTRack/releases) | | [Source]
-| LOGinstruments  | [Mac/Windows/Linux](https://github.com/leopard86/LOGinstruments/releases) | |  [Source](https://github.com/leopard86/LOGinstruments) | v0.4.0(https://github.com/lindenbergresearch/LRTRack) | v0.4.0
+| Lindenberg Research | [Mac/Windows](https://github.com/lindenbergresearch/LRTRack/releases) | | [Source](https://github.com/lindenbergresearch/LRTRack) | v0.4.0
+| LOGinstruments | [Mac/Windows/Linux](https://github.com/leopard86/LOGinstruments/releases) | |  [Source](https://github.com/leopard86/LOGinstruments) | v0.4.0
 | luckyxxl | | | [Source](https://github.com/luckyxxl/vcv_luckyxxl) | v0.4.0
 | ML-modules | [Mac/Windows](https://github.com/martin-lueders/ML_modules/releases) | | [Source](https://github.com/martin-lueders/ML-modules) | v0.4.0
 | mscHack | [Windows](https://github.com/mschack/VCV-Rack-Plugins/blob/master/mscHack.zip) | | [Source](https://github.com/mschack/VCV-Rack-Plugins) | v0.4.0
