@@ -22,7 +22,7 @@
 | Bogaudio Modules | | | [Source](https://github.com/bogaudio/BogaudioModules) | v0.4.0
 | dBiz | [Windows](https://github.com/dBiz/dBiz/releases) | | [Source](https://github.com/dBiz/dBiz) | v0.5.0
 | dekstop | [Mac/Windows](https://github.com/dekstop/vcvrackplugins_dekstop/releases) | | [Source](https://github.com/dekstop/vcvrackplugins_dekstop) | v0.4.0
-| Gratrix | | [Manual](http://gratrix.net/vcvrack/) | [Source](https://github.com/gratrix/vcv-gratrix) |
+| Gratrix | [Windows](http://gratrix.net/vcvrack/) | [Manual](http://gratrix.net/vcvrack/) | [Source](https://github.com/gratrix/vcv-gratrix) |
 | HetrickCV | [Mac/Windows](https://github.com/mhetrick/hetrickcv/releases) | [Manual](https://github.com/mhetrick/hetrickcv/blob/master/README.md) | [Source](https://github.com/mhetrick/hetrickcv) | v0.5.0
 | JE | [Windows](https://github.com/eres-j/VCVRack-plugin-JE/releases) | | [Source](https://github.com/eres-j/VCVRack-plugin-JE) | v0.5.0
 | JW-Modules | [Mac/Windows/Linux](https://github.com/jeremywen/JW-Modules/releases) | | [Source](https://github.com/jeremywen/JW-Modules) | v0.4.0
