@@ -34,7 +34,7 @@
 | Arable Instruments  | [Mac/Windows](https://github.com/adbrant/ArableInstruments/releases) | |  [Source](https://github.com/adbrant/ArableInstruments) | v0.4.0
 | LOGinstruments  | [Mac/Windows/Linux](https://github.com/leopard86/LOGinstruments/releases) | |  [Source](https://github.com/leopard86/LOGinstruments) | v0.4.0
 | mscHack | [Windows](https://github.com/mschack/VCV-Rack-Plugins/blob/master/mscHack.zip) | | [Source](https://github.com/mschack/VCV-Rack-Plugins) | v0.4.0
-| bid°° | [Windows](https://github.com/sebastien-bouffier/Bidoo/releases) | | [Source](https://github.com/sebastien-bouffier/Bidoo) | v0.4.0
+| bid°° | [Windows](https://github.com/sebastien-bouffier/Bidoo/releases) | | [Source](https://github.com/sebastien-bouffier/Bidoo) | v0.5.0
 | PvC | | | [Source](https://github.com/phdsg/PvC) |
 | Bogaudio Modules | | | [Source](https://github.com/bogaudio/BogaudioModules) | v0.4.0
 | Lindenberg Research | [Mac/Windows](https://github.com/lindenbergresearch/LRTRack/releases) | | [Source](https://github.com/lindenbergresearch/LRTRack) | v0.4.0
