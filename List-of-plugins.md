@@ -38,6 +38,7 @@
 | PvC | | | [Source](https://github.com/phdsg/PvC) |
 | Bogaudio Modules | | | [Source](https://github.com/bogaudio/BogaudioModules) | v0.4.0
 | Lindenberg Research | [Mac/Windows](https://github.com/lindenbergresearch/LRTRack/releases) | | [Source](https://github.com/lindenbergresearch/LRTRack) | v0.4.0
+| dBiz | [Windows](https://github.com/dBiz/dBiz/releases) | | [Source](https://github.com/dBiz/dBiz) | v0.5.0
 
 *Developers: Edit this page to add your plugins. Follow after Autodafe's example by placing bold links to Source, Mac, Windows, and/or Linux binaries. Please avoid direct links to downloads. If you have a "landing page" for your plugins with download links, use that instead.*
 
