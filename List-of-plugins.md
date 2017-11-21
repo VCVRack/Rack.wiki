@@ -30,7 +30,7 @@
 | Simple module pack | [Mac/Windows](https://github.com/IohannRabeson/VCVRack-Simple/releases) | | [Source](https://github.com/IohannRabeson/VCVRack-Simple) | v0.4.0
 | Sonus Dept | [Mac/Windows/Linux](http://sonusmodular.sonusdept.com/) | | [Source](https://gitlab.com/sonusdept/sonusmodular) | v0.5.0
 | Strum's Mental Modules | [Mac/Windows/Linux](https://github.com/Strum/Strums_Mental_VCV_Modules/blob/master/Releases) | [Manual](https://github.com/Strum/Strums_Mental_VCV_Modules/wiki/Mental-Modules-WIKI/) | [Source](https://github.com/Strum/Strums_Mental_VCV_Modules) | v0.4.0
-| VultModules | [Mac/Windows/Linux](https://modlfo.github.io/VultModules/download/) | [Manual](https://modlfo.github.io/VultModules/) | [Source](https://github.com/modlfo/VultModules) | v0.4.3
+| VultModules | [Mac/Windows/Linux](https://modlfo.github.io/VultModules/download/) | [Manual](https://modlfo.github.io/VultModules/) | [Source](https://github.com/modlfo/VultModules) | v0.5.0
 | Arable Instruments  | [Mac/Windows](https://github.com/adbrant/ArableInstruments/releases) | |  [Source](https://github.com/adbrant/ArableInstruments) | v0.4.0
 | LOGinstruments  | [Mac/Windows/Linux](https://github.com/leopard86/LOGinstruments/releases) | |  [Source](https://github.com/leopard86/LOGinstruments) | v0.4.0
 | mscHack | [Windows](https://github.com/mschack/VCV-Rack-Plugins/blob/master/mscHack.zip) | | [Source](https://github.com/mschack/VCV-Rack-Plugins) | v0.4.0
