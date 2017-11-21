@@ -17,11 +17,11 @@
 | Autodafe Blank Panel | [Mac/Windows/Linux](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-blank-panel-for-vcv-rack.html) | | | v0.4.0
 | Autodafe Drum Kit | [Mac/Windows/Linux](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-drum-kit-for-vcv-rack.html) | | [Source](https://github.com/antoniograzioli/Autodafe-Drums) | v0.4.0
 | Autodafe Module Pack | [Mac/Windows/Linux](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-module-pack-for-vcv-rack.html) | | [Source](https://github.com/antoniograzioli/Autodafe) | v0.4.0 |
-| av500 | | | [Source](https://github.com/av500/vcvrackplugins_av500) | v0.4.0
+| av500 | | | [Source](https://github.com/av500/vcvrackplugins_av500) | v0.5.0
 | bid°° | [Windows](https://github.com/sebastien-bouffier/Bidoo/releases) | | [Source](https://github.com/sebastien-bouffier/Bidoo) | v0.5.0
 | Bogaudio Modules | | | [Source](https://github.com/bogaudio/BogaudioModules) | v0.4.0
 | dBiz | [Windows](https://github.com/dBiz/dBiz/releases) | | [Source](https://github.com/dBiz/dBiz) | v0.5.0
-| dekstop | [Mac/Windows](https://github.com/dekstop/vcvrackplugins_dekstop/releases) | | [Source](https://github.com/dekstop/vcvrackplugins_dekstop) | v0.4.0
+| dekstop | [Mac/Windows v0.4](https://github.com/dekstop/vcvrackplugins_dekstop/releases) | | [Source](https://github.com/dekstop/vcvrackplugins_dekstop) | v0.5.0
 | Gratrix | [Windows](http://gratrix.net/vcvrack/) | [Manual](http://gratrix.net/vcvrack/) | [Source](https://github.com/gratrix/vcv-gratrix) | v0.5.0
 | HetrickCV | [Mac/Windows](https://github.com/mhetrick/hetrickcv/releases) | [Manual](https://github.com/mhetrick/hetrickcv/blob/master/README.md) | [Source](https://github.com/mhetrick/hetrickcv) | v0.5.0
 | JE | [Windows](https://github.com/eres-j/VCVRack-plugin-JE/releases) | | [Source](https://github.com/eres-j/VCVRack-plugin-JE) | v0.5.0
