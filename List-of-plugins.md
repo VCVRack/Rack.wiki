@@ -13,32 +13,39 @@
 
 | Plugin | Download | Manual | Source | Latest release* |
 |--------|----------|--------|--------|--------------|
+| Arable Instruments  | [Mac/Windows](https://github.com/adbrant/ArableInstruments/releases) | |  [Source](https://github.com/adbrant/ArableInstruments) | v0.4.0
 | Autodafe Blank Panel | [Mac/Windows/Linux](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-blank-panel-for-vcv-rack.html) | | | v0.4.0
 | Autodafe Drum Kit | [Mac/Windows/Linux](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-drum-kit-for-vcv-rack.html) | | [Source](https://github.com/antoniograzioli/Autodafe-Drums) | v0.4.0
 | Autodafe Module Pack | [Mac/Windows/Linux](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-module-pack-for-vcv-rack.html) | | [Source](https://github.com/antoniograzioli/Autodafe) | v0.4.0 |
 | av500 | | | [Source](https://github.com/av500/vcvrackplugins_av500) | v0.4.0
+| bid°° | [Windows](https://github.com/sebastien-bouffier/Bidoo/releases) | | [Source](https://github.com/sebastien-bouffier/Bidoo) | v0.5.0
+| Bogaudio Modules | | | [Source](https://github.com/bogaudio/BogaudioModules) | v0.4.0
+| dBiz | [Windows](https://github.com/dBiz/dBiz/releases) | | [Source](https://github.com/dBiz/dBiz) | v0.5.0
 | dekstop | [Mac/Windows](https://github.com/dekstop/vcvrackplugins_dekstop/releases) | | [Source](https://github.com/dekstop/vcvrackplugins_dekstop) | v0.4.0
 | Gratrix | | [Manual](http://gratrix.net/vcvrack/) | [Source](https://github.com/gratrix/vcv-gratrix) |
 | HetrickCV | [Mac/Windows](https://github.com/mhetrick/hetrickcv/releases) | [Manual](https://github.com/mhetrick/hetrickcv/blob/master/README.md) | [Source](https://github.com/mhetrick/hetrickcv) | v0.5.0
 | JE | [Windows](https://github.com/eres-j/VCVRack-plugin-JE/releases) | | [Source](https://github.com/eres-j/VCVRack-plugin-JE) | v0.5.0
-| KarateSnoopy | [Mac/Windows](https://github.com/KarateSnoopy/vcv-karatesnoopy/releases) | | [Source](https://github.com/KarateSnoopy/vcv-karatesnoopy) | v0.4.0
 | JW-Modules | [Mac/Windows/Linux](https://github.com/jeremywen/JW-Modules/releases) | | [Source](https://github.com/jeremywen/JW-Modules) | v0.4.0
+| KarateSnoopy | [Mac/Windows](https://github.com/KarateSnoopy/vcv-karatesnoopy/releases) | | [Source](https://github.com/KarateSnoopy/vcv-karatesnoopy) | v0.4.0
+| Lindenberg Research | [Mac/Windows](https://github.com/lindenbergresearch/LRTRack/releases) | | [Source]
+| LOGinstruments  | [Mac/Windows/Linux](https://github.com/leopard86/LOGinstruments/releases) | |  [Source](https://github.com/leopard86/LOGinstruments) | v0.4.0(https://github.com/lindenbergresearch/LRTRack) | v0.4.0
 | luckyxxl | | | [Source](https://github.com/luckyxxl/vcv_luckyxxl) | v0.4.0
 | ML-modules | [Mac/Windows](https://github.com/martin-lueders/ML_modules/releases) | | [Source](https://github.com/martin-lueders/ML-modules) | v0.4.0
+| mscHack | [Windows](https://github.com/mschack/VCV-Rack-Plugins/blob/master/mscHack.zip) | | [Source](https://github.com/mschack/VCV-Rack-Plugins) | v0.4.0
 | MS-Modules | [Mac/Windows](https://github.com/Phal-anx/MS-Modules/releases) | | [Source](https://github.com/Phal-anx/MS-Modules) | v0.4.0
 | NYSTHI | [Mac/Windows/Linux](https://github.com/nysthi/nysthi/releases/) | | | v0.4.12
+| PvC | [Windows](https://github.com/phdsg/PvC/releases/) | | [Source](https://github.com/phdsg/PvC) | v0.5.0
 | Simple module pack | [Mac/Windows](https://github.com/IohannRabeson/VCVRack-Simple/releases) | | [Source](https://github.com/IohannRabeson/VCVRack-Simple) | v0.4.0
 | Sonus Dept | [Mac/Windows/Linux](http://sonusmodular.sonusdept.com/) | | [Source](https://gitlab.com/sonusdept/sonusmodular) | v0.5.0
 | Strum's Mental Modules | [Mac/Windows/Linux](https://github.com/Strum/Strums_Mental_VCV_Modules/blob/master/Releases) | [Manual](https://github.com/Strum/Strums_Mental_VCV_Modules/wiki/Mental-Modules-WIKI/) | [Source](https://github.com/Strum/Strums_Mental_VCV_Modules) | v0.4.0
 | VultModules | [Mac/Windows/Linux](https://modlfo.github.io/VultModules/download/) | [Manual](https://modlfo.github.io/VultModules/) | [Source](https://github.com/modlfo/VultModules) | v0.5.0
-| Arable Instruments  | [Mac/Windows](https://github.com/adbrant/ArableInstruments/releases) | |  [Source](https://github.com/adbrant/ArableInstruments) | v0.4.0
-| LOGinstruments  | [Mac/Windows/Linux](https://github.com/leopard86/LOGinstruments/releases) | |  [Source](https://github.com/leopard86/LOGinstruments) | v0.4.0
-| mscHack | [Windows](https://github.com/mschack/VCV-Rack-Plugins/blob/master/mscHack.zip) | | [Source](https://github.com/mschack/VCV-Rack-Plugins) | v0.4.0
-| bid°° | [Windows](https://github.com/sebastien-bouffier/Bidoo/releases) | | [Source](https://github.com/sebastien-bouffier/Bidoo) | v0.5.0
-| PvC | | | [Source](https://github.com/phdsg/PvC) |
-| Bogaudio Modules | | | [Source](https://github.com/bogaudio/BogaudioModules) | v0.4.0
-| Lindenberg Research | [Mac/Windows](https://github.com/lindenbergresearch/LRTRack/releases) | | [Source](https://github.com/lindenbergresearch/LRTRack) | v0.4.0
-| dBiz | [Windows](https://github.com/dBiz/dBiz/releases) | | [Source](https://github.com/dBiz/dBiz) | v0.5.0
+
+
+
+
+
+
+
 
 *Developers: Edit this page to add your plugins. Follow after Autodafe's example by placing bold links to Source, Mac, Windows, and/or Linux binaries. Please avoid direct links to downloads. If you have a "landing page" for your plugins with download links, use that instead.*
 
