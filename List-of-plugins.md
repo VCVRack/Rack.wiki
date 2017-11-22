@@ -36,7 +36,7 @@
 | MS-Modules | [Mac/Windows](https://github.com/Phal-anx/MS-Modules/releases) | | [Source](https://github.com/Phal-anx/MS-Modules) | v0.4.0
 | NYSTHI | [Mac/Windows/Linux](https://github.com/nysthi/nysthi/releases/) | | | v0.5.0
 | PvC | [Windows](https://github.com/phdsg/PvC/releases/) | | [Source](https://github.com/phdsg/PvC) | v0.5.0
-| Simple module pack | [Mac/Windows](https://github.com/IohannRabeson/VCVRack-Simple/releases) | [Manual](https://iohannrabeson.github.io/VCVRack-Simple/) | [Source v0.5.0](https://github.com/IohannRabeson/VCVRack-Simple) | v0.4.0
+| Simple module pack | [Mac/Windows](https://github.com/IohannRabeson/VCVRack-Simple/releases) | [Manual](https://iohannrabeson.github.io/VCVRack-Simple/) | [Source](https://github.com/IohannRabeson/VCVRack-Simple) | v0.5.0
 | Sonus Dept | [Mac/Windows/Linux](http://sonusmodular.sonusdept.com/) | | [Source](https://gitlab.com/sonusdept/sonusmodular) | v0.5.0
 | Strum's Mental Modules | [Mac/Windows/Linux](https://github.com/Strum/Strums_Mental_VCV_Modules/blob/master/Releases) | [Manual](https://github.com/Strum/Strums_Mental_VCV_Modules/wiki/Mental-Modules-WIKI/) | [Source v0.5.0](https://github.com/Strum/Strums_Mental_VCV_Modules) | v0.5.0
 | VultModules | [Mac/Windows/Linux](https://modlfo.github.io/VultModules/download/) | [Manual](https://modlfo.github.io/VultModules/) | [Source](https://github.com/modlfo/VultModules) | v0.5.0
