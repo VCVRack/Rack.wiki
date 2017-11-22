@@ -33,7 +33,7 @@
 | luckyxxl | | | [Source](https://github.com/luckyxxl/vcv_luckyxxl) | v0.4.0
 | ML-modules | [Mac/Windows](https://github.com/martin-lueders/ML_modules/releases) | | [Source](https://github.com/martin-lueders/ML-modules) | v0.5.0
 | mscHack | [Windows](https://github.com/mschack/VCV-Rack-Plugins/blob/master/mscHack.zip) | | [Source](https://github.com/mschack/VCV-Rack-Plugins) | v0.5.0
-| MS-Modules | [Mac/Windows](https://github.com/Phal-anx/MS-Modules/releases) | | [Source](https://github.com/Phal-anx/MS-Modules) | v0.4.0
+| MS-Modules | [Windows](https://github.com/Phal-anx/MS-Modules/releases/tag/0.5.0) | | [Source](https://github.com/Phal-anx/MS-Modules) | v0.5.0
 | NYSTHI | [Mac/Windows/Linux](https://github.com/nysthi/nysthi/releases/) | | | v0.5.0
 | PvC | [Windows](https://github.com/phdsg/PvC/releases/) | | [Source](https://github.com/phdsg/PvC) | v0.5.0
 | Qwelk | [Windows](https://github.com/raincheque/qwelk/tree/master/dist/) | | [Source](https://github.com/raincheque/qwelk) | v0.5.0
