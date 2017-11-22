@@ -26,7 +26,7 @@
 | Hora Music | [Mac/Windows/Linux](https://gumroad.com/horamusic) | | | v0.5.0
 | HetrickCV | [Mac/Windows](https://github.com/mhetrick/hetrickcv/releases) | [Manual](https://github.com/mhetrick/hetrickcv/blob/master/README.md) | [Source](https://github.com/mhetrick/hetrickcv) | v0.5.0
 | JE | [Windows](https://github.com/eres-j/VCVRack-plugin-JE/releases) | | [Source](https://github.com/eres-j/VCVRack-plugin-JE) | v0.5.0
-| JW-Modules | [Mac/Windows/Linux](https://github.com/jeremywen/JW-Modules/releases) | | [Source](https://github.com/jeremywen/JW-Modules) | v0.4.0
+| JW-Modules | [Mac/Windows/Linux](https://github.com/jeremywen/JW-Modules/releases) | | [Source](https://github.com/jeremywen/JW-Modules) | v0.5.0
 | KarateSnoopy | [Windows](https://github.com/KarateSnoopy/vcv-karatesnoopy/releases) | | [Source](https://github.com/KarateSnoopy/vcv-karatesnoopy) | v0.5.0
 | Lindenberg Research | [Mac/Windows](https://github.com/lindenbergresearch/LRTRack/releases) | | [Source v0.5.0](https://github.com/lindenbergresearch/LRTRack) | v0.4.0
 | LOGinstruments | [Mac/Windows/Linux](https://github.com/leopard86/LOGinstruments/releases) | |  [Source](https://github.com/leopard86/LOGinstruments) | v0.4.0
