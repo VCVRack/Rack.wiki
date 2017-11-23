@@ -6,6 +6,7 @@
 | Audible Instruments | [Source](https://github.com/VCVRack/AudibleInstruments) | | [Mutable Instruments](https://mutable-instruments.net/) |
 | E-Series | [Source](https://github.com/VCVRack/ESeries) | | [Synthesis Technology](http://www.synthtech.com/) |
 | Befaco | [Source](https://github.com/VCVRack/Befaco) | | [Befaco](https://www.befaco.org/en/) |
+| Grayscale | | | [Grayscale](http://grayscale.info/) |
 
 ## Third-party
 
