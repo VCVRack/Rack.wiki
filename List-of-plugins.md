@@ -24,7 +24,7 @@
 | Bogaudio Modules | [Mac/Windows/Linux](https://github.com/bogaudio/BogaudioModules/releases) | | [Source](https://github.com/bogaudio/BogaudioModules) | v0.5.0
 | cf |[Mac/Windows](https://github.com/cfoulc/cf/releases) | | [Source](https://github.com/cfoulc/cf) | v0.5.0
 | dBiz | [Windows](https://github.com/dBiz/dBiz/releases) | | [Source](https://github.com/dBiz/dBiz) | v0.5.0
-| dekstop | [Mac/Windows](https://github.com/dekstop/vcvrackplugins_dekstop/releases) | | [Source v0.5.0](https://github.com/dekstop/vcvrackplugins_dekstop) | v0.4.0
+| dekstop | [Mac/Windows](https://github.com/dekstop/vcvrackplugins_dekstop/releases) | | [Source](https://github.com/dekstop/vcvrackplugins_dekstop) | v0.5.0
 | Gratrix | [Mac/Windows](http://gratrix.net/vcvrack/) | [Manual](http://gratrix.net/vcvrack/) | [Source](https://github.com/gratrix/vcv-gratrix) | v0.5.0
 | Hora Music | [Mac/Windows/Linux](https://gumroad.com/horamusic) | | | v0.5.0
 | HetrickCV | [Mac/Windows](https://github.com/mhetrick/hetrickcv/releases) | [Manual](https://github.com/mhetrick/hetrickcv/blob/master/README.md) | [Source](https://github.com/mhetrick/hetrickcv) | v0.5.0
