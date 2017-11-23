@@ -14,6 +14,7 @@
 
 | Plugin | Download | Manual | Source | Latest release* |
 |--------|----------|--------|--------|--------------|
+| Amalgamated Harmonics | [Mac/Windows](https://github.com/jhoar/AmalgamatedHarmonics/releases/tag/v0.5.0) | | [Source](https://github.com/jhoar/AmalgamatedHarmonics/tree/v0.5.0)| v0.5.0
 | Animated Circuits | [Mac/Windows](https://drive.google.com/drive/folders/15_buBKqEdGkuTn9EOeZuFqE2m4qH-xUu?usp=sharing) | | | v0.5.0
 | Arable Instruments  | [Mac/Windows](https://github.com/adbrant/ArableInstruments/releases) | |  [Source](https://github.com/adbrant/ArableInstruments) | v0.4.0
 | Autodafe Blank Panel | [Mac/Windows/Linux](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-blank-panel-for-vcv-rack.html) | | | v0.5.0
