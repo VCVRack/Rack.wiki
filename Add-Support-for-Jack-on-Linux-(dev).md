@@ -7,7 +7,7 @@ cd dep/rtaudio
 ./autogen.sh
 ./configure --with-jack --with-alsa
 make
-cp .libs/librtaudio.so* ../lib/
+cp -a .libs/librtaudio.so* ../lib/
 cd ../../
 make
 ```
