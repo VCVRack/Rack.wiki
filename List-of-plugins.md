@@ -15,7 +15,7 @@
 | Plugin | Download | Manual | Source | Latest release* |
 |--------|----------|--------|--------|--------------|
 | Arable Instruments  | [Mac/Windows](https://github.com/adbrant/ArableInstruments/releases) | |  [Source](https://github.com/adbrant/ArableInstruments) | v0.4.0
-| Autodafe Blank Panel | [Mac/Windows/Linux](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-blank-panel-for-vcv-rack.html) | | | v0.4.0
+| Autodafe Blank Panel | [Mac/Windows/Linux](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-blank-panel-for-vcv-rack.html) | | | v0.5.0
 | Autodafe Drum Kit | [Mac/Windows/Linux](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-drum-kit-for-vcv-rack.html) | | [Source](https://github.com/antoniograzioli/Autodafe-Drums) | v0.5.0
 | Autodafe Module Pack | [Mac/Windows/Linux](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-module-pack-for-vcv-rack.html) | | [Source](https://github.com/antoniograzioli/Autodafe) | v0.5.0 |
 | av500 | | | [Source](https://github.com/av500/vcvrackplugins_av500) | v0.5.0
