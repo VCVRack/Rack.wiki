@@ -57,4 +57,4 @@
 
 *Developers: Edit this page to add your plugins. Follow after Autodafe's example by placing bold links to Source, Mac, Windows, and/or Linux binaries. Please avoid direct links to downloads. If you have a "landing page" for your plugins with download links, use that instead.*
 
-*\*All v0.4.x plugins work with Rack v0.4. Developers: please follow the versioning instructions here* https://github.com/VCVRack/Rack/issues/266 Please don't write "dev"---that just means you haven't made a release yet. 
+*\*Developers: please follow the versioning instructions here* https://github.com/VCVRack/Rack/issues/266. In the vMAJOR.MINOR.REVISION scheme, vMAJOR.MINOR is the compatibility verison with Rack and .REVISION is the revision of your plugin. For example, v0.5.* plugins are all compatible with Rack v0.5.*.
