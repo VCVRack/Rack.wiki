@@ -43,7 +43,7 @@
 | NYSTHI | [Mac/Windows/Linux](https://github.com/nysthi/nysthi/releases/) | | | v0.5.1
 | PvC | [Windows](https://github.com/phdsg/PvC/releases/) | | [Source](https://github.com/phdsg/PvC) | v0.5.0
 | Qwelk | [Mac/Windows](https://github.com/raincheque/qwelk/tree/master/dist/) | | [Source](https://github.com/raincheque/qwelk) | v0.5.0
-| RJModules | [Mac/Windows/Linux](https://github.com/Miserlou/RJModules/tree/master/dist/) | | [Source](https://github.com/Miserlou/RJModules) | v0.5.0+
+| RJModules | [Mac/Windows/Linux](https://github.com/Miserlou/RJModules/tree/master/dist/) | [Manual](https://github.com/Miserlou/RJModules) | [Source](https://github.com/Miserlou/RJModules) | v0.5.0+
 | Simple module pack | [Mac/Windows](https://github.com/IohannRabeson/VCVRack-Simple/releases) | [Manual](https://iohannrabeson.github.io/VCVRack-Simple/) | [Source](https://github.com/IohannRabeson/VCVRack-Simple) | v0.5.0
 | Sonus Dept | [Mac/Windows/Linux](http://sonusmodular.sonusdept.com/) | [Manual](https://gitlab.com/sonusdept/sonusmodular#sonus-modular) | [Source](https://gitlab.com/sonusdept/sonusmodular) | v0.5.0
 | Strum's Mental Modules | [Mac/Windows/Linux](https://github.com/Strum/Strums_Mental_VCV_Modules/blob/master/Releases) | [Manual](https://github.com/Strum/Strums_Mental_VCV_Modules/wiki/Mental-Modules-WIKI/) | [Source](https://github.com/Strum/Strums_Mental_VCV_Modules) | v0.5.0
