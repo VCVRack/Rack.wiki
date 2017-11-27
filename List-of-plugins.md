@@ -40,7 +40,7 @@
 | MS-Modules | [Windows/Linux/Mac](https://github.com/Phal-anx/MS-Modules/releases/tag/0.5.1) | | [Source](https://github.com/Phal-anx/MS-Modules) | v0.5.0
 | MrLumps | [Mac](https://github.com/dotinspace/vcv-MrLumps/releases) | | [Source](https://github.com/dotinspace/vcv-MrLumps) | v0.4.0
 | NauModular | [Mac/Windows](https://github.com/naus3a/NauModular/releases/) | |[Source](https://github.com/naus3a/NauModular) | v0.5.0
-| NYSTHI | [Mac/Windows/Linux](https://github.com/nysthi/nysthi/releases/) | | | v0.5.1
+| NYSTHI | [Mac/Windows/Linux](https://github.com/nysthi/nysthi/releases/) | | | v0.5.2.1
 | PvC | [Windows](https://github.com/phdsg/PvC/releases/) | | [Source](https://github.com/phdsg/PvC) | v0.5.0
 | Qwelk | [Mac/Windows](https://github.com/raincheque/qwelk/tree/master/dist/) | | [Source](https://github.com/raincheque/qwelk) | v0.5.0
 | RJModules | [Mac/Windows/Linux](https://github.com/Miserlou/RJModules/tree/master/dist/) | [Manual](https://github.com/Miserlou/RJModules) | [Source](https://github.com/Miserlou/RJModules) | v0.5.0+
