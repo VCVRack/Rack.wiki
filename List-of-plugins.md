@@ -12,7 +12,7 @@
 
 *Install third-party plugins at your own risk. Like VST plugins, installing plugins from unknown sources may compromise your computer and personal information.*
 
-*Developers: Please find and edit your plugin entry in the plugins/ folder of https://github.com/VCVRack/community to correct and add details, and send a pull request. It is easiest to do this using GitHub's web-based edit tool (pencil icon) without cloning.*
+**This list will soon be replaced with https://github.com/VCVRack/community. Developers, please correct and add details to your entry, and send a pull request. It is easiest to do this using GitHub's web-based edit tool (pencil icon) without cloning.**
 
 | Plugin | Download | Manual | Source | Latest release* |
 |--------|----------|--------|--------|--------------|
