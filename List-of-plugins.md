@@ -18,7 +18,7 @@
 |--------|----------|--------|--------|--------------|
 | Amalgamated Harmonics | [Mac/Windows/Linux](https://github.com/jhoar/AmalgamatedHarmonics/releases/tag/v0.5.3) | | [Source](https://github.com/jhoar/AmalgamatedHarmonics/tree/v0.5.3)| v0.5.3
 | Animated Circuits | [Mac/Windows](https://drive.google.com/drive/folders/15_buBKqEdGkuTn9EOeZuFqE2m4qH-xUu?usp=sharing) | | | v0.5.0
-| Arable Instruments  | [Mac/Windows](https://github.com/adbrant/ArableInstruments/releases) | |  [Source](https://github.com/adbrant/ArableInstruments) | v0.4.0
+| Arable Instruments  | [Mac/Windows/Linux](https://github.com/adbrant/ArableInstruments/releases) | |  [Source](https://github.com/adbrant/ArableInstruments) | v0.5.0
 | Autodafe Blank Panel | [Mac/Windows/Linux](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-blank-panel-for-vcv-rack.html) | | | v0.5.0
 | Autodafe Drum Kit | [Mac/Windows/Linux](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-drum-kit-for-vcv-rack.html) | | [Source](https://github.com/antoniograzioli/Autodafe-Drums) | v0.5.0
 | Autodafe Module Pack | [Mac/Windows/Linux](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-module-pack-for-vcv-rack.html) | | [Source](https://github.com/antoniograzioli/Autodafe) | v0.5.0 |
