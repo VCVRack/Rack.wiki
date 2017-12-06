@@ -38,6 +38,7 @@
 | LOGinstruments | [Mac/Windows/Linux](https://github.com/leopard86/LOGinstruments/releases) | |  [Source](https://github.com/leopard86/LOGinstruments) | v0.5.1
 | luckyxxl | [Windows](https://github.com/luckyxxl/vcv_luckyxxl/releases/) | | [Source](https://github.com/luckyxxl/vcv_luckyxxl) | v0.5.0
 | ML-modules | [Mac/Windows](https://github.com/martin-lueders/ML_modules/releases) | | [Source](https://github.com/martin-lueders/ML-modules) | v0.5.0
+| Monome | [Mac/Windows/Linux ](https://github.com/Dewb/monome-rack) | | [Source](https://github.com/Dewb/monome-rack.git) | v0.5.0
 | mscHack | [Windows](https://github.com/mschack/VCV-Rack-Plugins/blob/master/mscHack.zip) | | [Source](https://github.com/mschack/VCV-Rack-Plugins) | v0.5.0
 | MSM | [Mac/Windows/Linux](https://github.com/Phal-anx/MSM/releases/tag/0.5.3) | | [Source](https://github.com/Phal-anx/MSM) | v0.5.0
 | MrLumps | [Mac](https://github.com/dotinspace/vcv-MrLumps/releases) | | [Source](https://github.com/dotinspace/vcv-MrLumps) | v0.4.0
