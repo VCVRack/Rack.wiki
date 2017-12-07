@@ -16,6 +16,7 @@
 
 | Plugin | Download | Manual | Source | Latest release* |
 |--------|----------|--------|--------|--------------|
+| Aepelzens Modules | | | [Source](https://github.com/Aepelzen/AepelzensModules)| v0.5.0
 | Amalgamated Harmonics | [Mac/Windows/Linux](https://github.com/jhoar/AmalgamatedHarmonics/releases/tag/v0.5.3) | | [Source](https://github.com/jhoar/AmalgamatedHarmonics/tree/v0.5.3)| v0.5.3
 | Animated Circuits | [Mac/Windows](https://gumroad.com/animatedcircuits) | [Manual](https://drive.google.com/open?id=15_buBKqEdGkuTn9EOeZuFqE2m4qH-xUu) | | v0.5.0
 | Arable Instruments  | [Mac/Windows/Linux](https://github.com/adbrant/ArableInstruments/releases) | |  [Source](https://github.com/adbrant/ArableInstruments) | v0.5.0
