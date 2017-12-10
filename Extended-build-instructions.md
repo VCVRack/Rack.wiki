@@ -1,4 +1,3 @@
-# Extended build instructions
 This page is there to enable users to document os/platform specific details concerning building the Rack project. Feel free to extend this page if you learned something that is not on it yet.
 
 This information is supposed to be an extension to [README.md](https://github.com/VCVRack/Rack/blob/v0.5/README.md) so make sure you read that first.
