@@ -42,11 +42,11 @@
 | Monome | [Mac/Windows/Linux ](https://github.com/Dewb/monome-rack) | | [Source](https://github.com/Dewb/monome-rack) | v0.5.0
 | mscHack | [Windows](https://github.com/mschack/VCV-Rack-Plugins/blob/master/mscHack.zip) | | [Source](https://github.com/mschack/VCV-Rack-Plugins) | v0.5.0
 | MSM | [Mac/Windows/Linux](https://github.com/Phal-anx/MSM/releases/tag/0.5.3) | | [Source](https://github.com/Phal-anx/MSM) | v0.5.0
-| MrLumps | [Mac](https://github.com/dotinspace/vcv-MrLumps/releases) | | [Source](https://github.com/dotinspace/vcv-MrLumps) | v0.4.0
+| MrLumps | [Mac/Windows/Linux](https://github.com/djpeterso23662/MrLumps/releases) | | [Source](https://github.com/djpeterso23662/MrLumps) | v0.5.1
 | NauModular | [Mac/Windows](https://github.com/naus3a/NauModular/releases/) | |[Source](https://github.com/naus3a/NauModular) | v0.5.0
 | NonLinearInstruments | [Mac/Windows](https://github.com/NonLinearInstruments/NLNRI_VCVRackPlugins/releases) | | [Source](https://github.com/NonLinearInstruments/NLNRI_VCVRackPlugins) | v0.5.0
 | NYSTHI | [Mac/Windows/Linux](https://github.com/nysthi/nysthi/releases/) | | | v0.5.4.1
-| PvC | [Windows/Linux](https://github.com/phdsg/PvC/releases/) | | [Source](https://github.com/phdsg/PvC) | v0.5.3
+| PvC | [Windows/Linux](https://github.com/phdsg/PvC/releases/) | | [Source](https://github.com/phdsg/PvC) | v0.5.1
 | Qwelk | [Mac/Windows](https://github.com/raincheque/qwelk/tree/master/dist/) | | [Source](https://github.com/raincheque/qwelk) | v0.5.0
 | RJModules | [Mac/Windows/Linux](https://github.com/Miserlou/RJModules/tree/master/dist/) | [Manual](https://github.com/Miserlou/RJModules) | [Source](https://github.com/Miserlou/RJModules) | v0.5.0+
 | RODENTMODULES | [](https://github.com/RODENTCAT/RODENTMODULES) || [Source](https://github.com/RODENTCAT/RODENTMODULES) |
