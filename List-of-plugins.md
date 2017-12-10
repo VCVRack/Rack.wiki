@@ -55,7 +55,7 @@
 | Sonus Dept | [Mac/Windows/Linux](http://sonusmodular.sonusdept.com/) | [Manual](https://gitlab.com/sonusdept/sonusmodular#sonus-modular) | [Source](https://gitlab.com/sonusdept/sonusmodular) | v0.5.0
 | Stellare Modular | [Mac/Windows/Linux](https://github.com/stellare-modular/vcv-rack/releases/tag/0.5.0) | | | v0.5.0
 | Strum's Mental Modules | [Mac/Windows/Linux](https://github.com/Strum/Strums_Mental_VCV_Modules/releases) | [Manual](https://github.com/Strum/Strums_Mental_VCV_Modules/wiki/Mental-Modules-WIKI/) | [Source](https://github.com/Strum/Strums_Mental_VCV_Modules) | v0.5.2
-| trowaSoft | [Mac/Windows/Linux](http://www.geekasaurusrex.net/page/trowaSoft-Sequencer-Modules-for-VCV-Rack.aspx) |  | [Source](https://github.com/j4s0n-c/trowaSoft-VCV) | v0.5.0
+| trowaSoft | [Windows](http://www.geekasaurusrex.net/page/trowaSoft-Sequencer-Modules-for-VCV-Rack.aspx) |  | [Source](https://github.com/j4s0n-c/trowaSoft-VCV) | v0.5.0
 | ValleyRackFree | [Mac/Windows/Linux](https://github.com/ValleyAudio/ValleyRackFree/releases/tag/0.5.1) | [Manual](https://github.com/ValleyAudio/ValleyRackFree/) | [Source](https://github.com/ValleyAudio/ValleyRackFree/) | v0.5.1
 | VultModules | [Mac/Windows/Linux](https://modlfo.github.io/VultModules/download/) | [Manual](https://modlfo.github.io/VultModules/) | | v0.5.1
 
