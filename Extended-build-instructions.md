@@ -15,5 +15,7 @@ To build Rack on a clean Ubuntu install, You need to install a few libraries. Yo
 sudo apt-get install libx11-dev libxrandr-dev libxinerama-dev libxcursor-dev libgl1-mesa-dev libglu1-mesa-dev zlib1g-dev libasound2-dev libgtk2.0-dev
 ```
 ### Windows
+TODO
 
 ### Osx
+TODO
