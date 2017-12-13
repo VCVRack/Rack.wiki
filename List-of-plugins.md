@@ -45,7 +45,7 @@
 | MrLumps | [Mac/Windows/Linux](https://github.com/djpeterso23662/MrLumps/releases) | | [Source](https://github.com/djpeterso23662/MrLumps) | v0.5.1
 | NauModular | [Mac/Windows](https://github.com/naus3a/NauModular/releases/) | |[Source](https://github.com/naus3a/NauModular) | v0.5.0
 | NonLinearInstruments | [Mac/Windows](https://github.com/NonLinearInstruments/NLNRI_VCVRackPlugins/releases) | | [Source](https://github.com/NonLinearInstruments/NLNRI_VCVRackPlugins) | v0.5.0
-| NYSTHI | [Mac/Windows/Linux](https://github.com/nysthi/nysthi/releases/) | | | v0.5.4.1
+| NYSTHI | [Mac/Windows/Linux](https://github.com/nysthi/nysthi/releases/) | | | v0.5.6
 | PvC | [Windows/Linux](https://github.com/phdsg/PvC/releases/) | | [Source](https://github.com/phdsg/PvC) | v0.5.3
 | Qwelk | [Mac/Windows](https://github.com/raincheque/qwelk/tree/master/dist/) | | [Source](https://github.com/raincheque/qwelk) | v0.5.0
 | RJModules | [Mac/Windows/Linux](https://github.com/Miserlou/RJModules/tree/master/dist/) | [Manual](https://github.com/Miserlou/RJModules) | [Source](https://github.com/Miserlou/RJModules) | v0.5.0+
