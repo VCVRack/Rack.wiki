@@ -24,7 +24,7 @@
 | Autodafe Drum Kit | [Mac/Windows/Linux](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-drum-kit-for-vcv-rack.html) | | [Source](https://github.com/antoniograzioli/Autodafe-Drums) | v0.5.0
 | Autodafe Module Pack | [Mac/Windows/Linux](http://www.autodafe.net/virtual-instruments/vcv-rack-modules/autodafe-module-pack-for-vcv-rack.html) | | [Source](https://github.com/antoniograzioli/Autodafe) | v0.5.0 |
 | av500 | | | [Source](https://github.com/av500/vcvrackplugins_av500) | v0.5.0
-| bid°° | [Windows](https://github.com/sebastien-bouffier/Bidoo/releases/tag/0.5.6) | | [Source](https://github.com/sebastien-bouffier/Bidoo) | v0.5.6
+| bid°° | [Mac/Windows/Linux](https://github.com/sebastien-bouffier/Bidoo/releases/tag/0.5.6) | | [Source](https://github.com/sebastien-bouffier/Bidoo) | v0.5.6
 | Bogaudio Modules | [Mac/Windows/Linux](https://github.com/bogaudio/BogaudioModules/releases) | | [Source](https://github.com/bogaudio/BogaudioModules) | v0.5.0
 | cf |[Mac/Windows/Linux](https://github.com/cfoulc/cf/releases) | [Manual](https://github.com/cfoulc/cf/blob/master/README.md)| [Source](https://github.com/cfoulc/cf) | v0.5.0
 | dBiz | [Windows](https://github.com/dBiz/dBiz/releases) | | [Source](https://github.com/dBiz/dBiz) | v0.5.0
