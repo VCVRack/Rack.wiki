@@ -41,7 +41,7 @@
 | luckyxxl | [Windows](https://github.com/luckyxxl/vcv_luckyxxl/releases/) | | [Source](https://github.com/luckyxxl/vcv_luckyxxl) | v0.5.0
 | ML-modules | [Mac/Windows](https://github.com/martin-lueders/ML_modules/releases) | | [Source](https://github.com/martin-lueders/ML-modules) | v0.5.0
 | mscHack | [Windows](https://github.com/mschack/VCV-Rack-Plugins/blob/master/mscHack.zip) | | [Source](https://github.com/mschack/VCV-Rack-Plugins) | v0.5.0
-| MSM | [Mac/Windows/Linux](https://github.com/Phal-anx/MSM/releases/tag/0.5.3) | | [Source](https://github.com/Phal-anx/MSM) | v0.5.0
+| MSM | [Mac/Windows/Linux](https://github.com/Phal-anx/MSM/releases/tag/0.5.4) | | [Source](https://github.com/Phal-anx/MSM) | v0.5.4
 | MrLumps | [Mac/Windows/Linux](https://github.com/djpeterso23662/MrLumps/releases) | | [Source](https://github.com/djpeterso23662/MrLumps) | v0.5.1
 | NauModular | [Mac/Windows](https://github.com/naus3a/NauModular/releases/) | |[Source](https://github.com/naus3a/NauModular) | v0.5.0
 | Nohmad Modules | [Mac/Windows/Linux](https://github.com/joelrobichaud/Nohmad/releases) | | [Source](https://github.com/joelrobichaud/Nohmad) | v0.5.1
