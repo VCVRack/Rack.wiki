@@ -19,3 +19,12 @@ TODO
 
 ### Osx
 TODO
+
+#### Batch updating & rebuilding your existing (git)plugins from github - using Terminal
+(learned this from [Phdsg](https://www.facebook.com/phdsg) )
+
+I just takes two commands in two different directories 👍 
+Within github>Rack>Plugins directory : "for d in *;do cd "$d";git pull;cd ..;done"
+Within github>Rack directory : "make allplugins -j$(nproc)"
+
+(the last -j$(nproc) command is an option to parallelise things over cores so if you have eg 4 cores, you would use "-j4")
