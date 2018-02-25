@@ -12,7 +12,7 @@ TODO
 #### Ubuntu (17.10)
 To build Rack on a clean Ubuntu install, You need to install a few libraries. You can do this like so:
 ```
-sudo apt-get install libx11-dev libxrandr-dev libxinerama-dev libxcursor-dev libgl1-mesa-dev libglu1-mesa-dev zlib1g-dev libasound2-dev libgtk2.0-dev
+sudo apt-get install libx11-dev libxrandr-dev libxinerama-dev libxcursor-dev libgl1-mesa-dev libglu1-mesa-dev zlib1g-dev libasound2-dev libgtk2.0-dev curl
 ```
 ### Windows
 If you get this error when using this step:
