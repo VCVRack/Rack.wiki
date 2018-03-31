@@ -3,7 +3,10 @@ This page is there to enable users to document os/platform specific details conc
 This information is supposed to be an extension to [README.md](https://github.com/VCVRack/Rack/blob/v0.5/README.md) so make sure you read that first.
 
 ## Interesting build options
-TODO
+
+As [mentioned by the author on facebook](https://www.facebook.com/groups/vcvrack/permalink/168894280437391/?comment_id=168905743769578&reply_comment_id=169224827071003&comment_tracking=%7B%22tn%22%3A%22R%22%7D) `make RELEASE=1` enables the plugin manager; but **plugin developers beware** - with this option enabled, the plugin manager can write over your development files if you accidentally sync your own plugin.
+
+[+ TODO?]
 
 ## Platform specific instructions
 
