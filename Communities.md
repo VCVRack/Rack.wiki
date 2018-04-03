@@ -10,4 +10,4 @@
 - Discord https://discord.gg/wxa89Mh
 - Reddit https://www.reddit.com/r/vcvrack/
 - IRC http://freenode.net/ #VCVRack
-- Hispasonic thread (castilian and hispanic) https://www.hispasonic.com/foros/foro-vcv-rack/516252
+- Hispasonic thread (Spanish) https://www.hispasonic.com/foros/foro-vcv-rack/516252
