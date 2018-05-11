@@ -8,4 +8,5 @@ Here are a few of examples -- the first two are "just looking" and the third is 
 
 ### Guidelines
 
-1. when exporting/importing Core Audio Inteface modules, make sure the exported audio device is unspecified (e.g. `deviceName=""` to ensure it doesn't collide with an existing Audio Interface module already in the current patch
+1. when exporting/importing Core Audio Interface modules, make sure the exported audio device is unspecified (e.g. `deviceName=""` to ensure it doesn't collide with an existing Audio Interface module already in the current patch
+1. if you're having stability issues/crashes after changing a patch manually, delete `autosave.vcv`, troubleshoot/fix your patch changes, and try again
