@@ -1,1 +1,0 @@
-Official statement [crosslink](https://github.com/VCVRack/Rack/issues/807).
