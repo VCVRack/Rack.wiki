@@ -1,1 +1,1 @@
-Moved to https://vcvrack.com/manual/QuickStart.html
+This wiki, which has served its purpose as a temporary user-editable manual, has been moved to https://vcvrack.com/manual/.
